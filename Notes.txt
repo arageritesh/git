@@ -57,3 +57,10 @@ Merge: git merge <branch-name>
 Combines the specified branch into your current active branch.
 Rebase: git rebase <branch-name>
 Reapplies your current branch's commits on top of the specified branch to maintain a linear history. 
+
+To keep your changes staged (ready to re-commit):
+git reset --soft HEAD~1
+To keep your changes but unstage them (default):
+git reset HEAD~1
+To delete the changes completely (Danger: cannot be easily undone):
+git reset --hard HEAD~1
