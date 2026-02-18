@@ -47,4 +47,13 @@ git commit --amend:
 The git commit --amend command is a convenient way to modify the most recent commit. It does not modify the existing commit; instead,
  it creates a new commit object that replaces the old one entirely, resulting in a rewritten project history.
 
- git stash: 
+ git stash: temporary push
+
+ Merge: git merge <branch-name>
+Combines the specified branch into your current active branch.
+Rebase: git rebase <branch-name>
+Reapplies your current branch's commits on top of the specified branch to maintain a linear history. 
+Merge: git merge <branch-name>
+Combines the specified branch into your current active branch.
+Rebase: git rebase <branch-name>
+Reapplies your current branch's commits on top of the specified branch to maintain a linear history. 
