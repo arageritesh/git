@@ -1,0 +1,50 @@
+git clone git_repository_link
+ 
+git gui : opens git hui.
+you can see untracked files there. you can add or drag them in untracked section. then you can add commit message in right hand side box and then commit it.
+ 
+ls : list of directories
+ 
+nano filename : opens file with edit mode.
+ 
+rm filename : removes file from directory.
+ 
+git status: checks the current branch on which we are working.
+ 
+git add filename1 filename2 : track untracked files.
+ 
+git push origin master or main: push the changes that you have made.
+ 
+git commit -m "commit_message": commit the files. kind of permanent save.
+ 
+git log: it shows the previous git commits that you have made.
+ 
+git reset:
+git reset --hard "any_previous_commit_hash" : All the changes gets revert back to that stage.
+ 
+git push origin master --force: force push of changes
+ 
+for above command: go to settings -> repository -> check wheather allowed to force push is enabled or not. if not then enable it.
+ 
+while doing git push it asks for username and password.
+
+***Git branching***
+
+ git branch : To check on which branch we are working
+
+ git checkout branchname:
+ Checking out a branch updates the files in the working directory to match the version stored in that branch,
+ and it tells Git to record all new commits on that branch.
+
+git status: 
+The git status command displays the current state of the working directory and the staging area. It is a frequently used command 
+that provides essential information without modifying your repository's history or contents.
+staged changes , unstaged changes, untracked files, merge conflicts.
+
+git amend: revert your last commit.
+
+git commit --amend: 
+The git commit --amend command is a convenient way to modify the most recent commit. It does not modify the existing commit; instead,
+ it creates a new commit object that replaces the old one entirely, resulting in a rewritten project history.
+
+ git stash: 
